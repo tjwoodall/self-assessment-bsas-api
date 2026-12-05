@@ -915,6 +915,7 @@ paths:
               Foreign Property Trigger for TY 2025-26 and after:
                 value:
                   $ref: ./examples/trigger/def2/trigger_foreign_property_request.json
+        required: true
       responses:
         "200":
           description: Success
@@ -10005,6 +10006,7 @@ paths:
               Zero Adjustments request for TY 2024-25 and after:
                 value:
                   $ref: ./examples/submit_self_employment_accounting_adjustments/def2/submit_se_adjustments_zero.json
+        required: true
       responses:
         "200":
           description: Success
@@ -17326,6 +17328,7 @@ paths:
               Zero Adjustments request for TY 2026-27 onwards:
                 value:
                   $ref: ./examples/submit_uk_property_accounting_adjustments/def4/submit_uk_property_accounting_adjustments_zero.json
+        required: true
       responses:
         "200":
           description: Success
@@ -26537,6 +26540,7 @@ paths:
               TY-2026-27 onwards - Foreign Property Zero Adjustments:
                 value:
                   $ref: ./examples/submit_foreign_property_accounting_adjustments/def4/submit_foreign_property_accounting_adjustments_zero.json
+        required: true
       responses:
         "200":
           description: Success
