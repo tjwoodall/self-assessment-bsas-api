@@ -45,6 +45,9 @@
       "propertyAllowance": 0.12
     },
     
+    "adjustedProfit": 0.12,
+    "foreignTaxPaid": 0.12,
+    
     "taxableProfit": 12500
   },
   "adjustments": {
@@ -74,6 +77,9 @@
     "deductions": {
       "propertyAllowance": 0.12
     },
+    
+    "adjustedProfit": 0.12,
+    "foreignTaxPaid": 0.12,
     
     "taxableProfit": 12500
   }

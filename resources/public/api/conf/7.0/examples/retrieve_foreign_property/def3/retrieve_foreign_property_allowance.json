@@ -48,6 +48,9 @@
       "propertyAllowance": 0.25
     },
     
+    "adjustedProfit": 0.12,
+    "foreignTaxPaid": 0.12,
+    
     "taxableProfit": 2500,
     "countryLevelDetail": [
       {
@@ -79,6 +82,9 @@
           "propertyAllowance": 0.25
         },
         
+        "adjustedProfit": 0.12,
+        "foreignTaxPaid": 0.12,
+        
         "taxableProfit": 0.12,
         "propertyLevelDetail": [
           {
@@ -100,7 +106,6 @@
               "other": 0.15
             },
             "netProfit": 0.03,
-            "netLoss": 0.04,
             "totalAdditions": 0.05,
             "additions": {
               "privateUseAdjustment": 0.19,
@@ -111,8 +116,10 @@
               "propertyAllowance": 0.25
             },
             
-            "taxableProfit": 1.12,
-            "adjustedIncomeTaxLoss": 1.13
+            "adjustedProfit": 0.12,
+            "foreignTaxPaid": 0.12,
+            
+            "taxableProfit": 1.12
           }
         ]
       }
@@ -167,6 +174,9 @@
       "propertyAllowance": 0.25
     },
     
+    "adjustedProfit": 0.12,
+    "foreignTaxPaid": 0.12,
+    
     "taxableProfit": 2500,
     "countryLevelDetail": [
       {
@@ -198,6 +208,9 @@
           "propertyAllowance": 0.25
         },
         
+        "adjustedProfit": 0.12,
+        "foreignTaxPaid": 0.12,
+        
         "taxableProfit": 0.12,
         "propertyLevelDetail": [
           {
@@ -219,7 +232,6 @@
               "other": 0.15
             },
             "netProfit": 0.03,
-            "netLoss": 0.04,
             "totalAdditions": 0.05,
             "additions": {
               "privateUseAdjustment": 0.19,
@@ -230,8 +242,10 @@
               "propertyAllowance": 0.25
             },
             
-            "taxableProfit": 1.12,
-            "adjustedIncomeTaxLoss": 1.13
+            "adjustedProfit": 0.12,
+            "foreignTaxPaid": 0.12,
+            
+            "taxableProfit": 1.12
           }
         ]
       }

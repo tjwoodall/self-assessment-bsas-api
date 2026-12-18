@@ -53,6 +53,9 @@
       "zeroEmissionsCarAllowance": 0.12
     },
     
+    "adjustedProfit": 0.12,
+    "foreignTaxPaid": 0.12,
+    
     "taxableProfit": 2500,
     "countryLevelDetail": [
       {
@@ -89,6 +92,9 @@
           "zeroEmissionsCarAllowance": 0.12
         },
         
+        "adjustedProfit": 0.12,
+        "foreignTaxPaid": 0.12,
+        
         "taxableProfit": 0.12,
         "propertyLevelDetail": [
           {
@@ -110,7 +116,6 @@
               "other": 0.15
             },
             "netProfit": 0.03,
-            "netLoss": 0.04,
             "totalAdditions": 0.05,
             "additions": {
               "privateUseAdjustment": 0.19,
@@ -127,8 +132,10 @@
               "zeroEmissionsCarAllowance": 0.29
             },
             
-            "taxableProfit": 1.12,
-            "adjustedIncomeTaxLoss": 1.13
+            "adjustedProfit": 0.12,
+            "foreignTaxPaid": 0.12,
+            
+            "taxableProfit": 1.12
           }
         ]
       }
@@ -186,6 +193,9 @@
       "otherCapitalAllowance": 0.12
     },
     
+    "adjustedProfit": 0.12,
+    "foreignTaxPaid": 0.12,
+    
     "taxableProfit": 2500,
     "countryLevelDetail": [
       {
@@ -220,6 +230,9 @@
           "otherCapitalAllowance": 0.12
         },
         
+        "adjustedProfit": 0.12,
+        "foreignTaxPaid": 0.12,
+        
         "taxableProfit": 0.12,
         "propertyLevelDetail": [
           {
@@ -241,7 +254,6 @@
               "other": 0.15
             },
             "netProfit": 0.03,
-            "netLoss": 0.04,
             "totalAdditions": 0.05,
             "additions": {
               "privateUseAdjustment": 0.19,
@@ -258,8 +270,10 @@
               "zeroEmissionsCarAllowance": 0.29
             },
             
-            "taxableProfit": 1.12,
-            "adjustedIncomeTaxLoss": 1.13
+            "adjustedProfit": 0.12,
+            "foreignTaxPaid": 0.12,
+            
+            "taxableProfit": 1.12
           }
         ]
       }
