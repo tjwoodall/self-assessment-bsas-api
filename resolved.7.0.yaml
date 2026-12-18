@@ -6960,7 +6960,7 @@ paths:
                   additionalProperties: false
                   description: Retrieve a Self-Employment Business Source Adjustable
                     Summary Response.
-                - title: "[Test only]  For TY 2026-27 and after"
+                - title: ' For TY 2026-27 and after'
                   required:
                   - adjustableSummaryCalculation
                   - inputs
@@ -14681,7 +14681,7 @@ paths:
                         summary calculation.
                   description: Retrieve a UK property Business Source Adjustable Summary
                     Response.
-                - title: "[Test only] For TY 2026-27 and after"
+                - title: For TY 2026-27 and after
                   required:
                   - adjustableSummaryCalculation
                   - adjustedSummaryCalculation
@@ -23368,6 +23368,34 @@ paths:
                           additionalProperties: false
                           description: Object containing the deduction for foreign
                             property income sources.
+                        adjustedProfit:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted profit for the\
+                            \ year for the foreign property business. The value must\
+                            \ be between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        adjustedLoss:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted loss for the year\
+                            \ for the foreign property business. The value must be\
+                            \ between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        foreignTaxPaid:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The amount of foreign tax paid\
+                            \ in pounds sterling for the foreign property business.\
+                            \ The value must be between 0 and 99999999999.99 up to\
+                            \ 2 decimal places."
+                          example: 1000.45
                         taxableProfit:
                           multipleOf: 0.01
                           maximum: 99999999999.99
@@ -23699,6 +23727,36 @@ paths:
                                 additionalProperties: false
                                 description: Object containing the deduction for foreign
                                   property income sources.
+                              adjustedProfit:
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: "[ Test Only ] The adjusted profit for\
+                                  \ the year for the foreign property business. The\
+                                  \ value must be between 0 and 99999999999.99 up\
+                                  \ to 2 decimal places."
+                                example: 1000.45
+                              adjustedLoss:
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: "[ Test Only ] The adjusted loss for\
+                                  \ the year for the foreign property business. The\
+                                  \ value must be between 0 and 99999999999.99 up\
+                                  \ to 2 decimal places."
+                                example: 1000.45
+                              foreignTaxPaid:
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: "[ Test Only ] The amount of foreign\
+                                  \ tax paid in pounds sterling for the foreign property\
+                                  \ business. The value must be between 0 and 99999999999.99\
+                                  \ up to 2 decimal places."
+                                example: 1000.45
                               taxableProfit:
                                 multipleOf: 0.01
                                 maximum: 99999999999.99
@@ -24051,6 +24109,36 @@ paths:
                                       additionalProperties: false
                                       description: Object containing the deductions
                                         for foreign property income sources.
+                                    adjustedProfit:
+                                      multipleOf: 0.01
+                                      maximum: 99999999999.99
+                                      minimum: 0
+                                      type: number
+                                      description: "[ Test Only ] The adjusted profit\
+                                        \ for the year for the foreign property business.\
+                                        \ The value must be between 0 and 99999999999.99\
+                                        \ up to 2 decimal places."
+                                      example: 1000.45
+                                    adjustedLoss:
+                                      multipleOf: 0.01
+                                      maximum: 99999999999.99
+                                      minimum: 0
+                                      type: number
+                                      description: "[ Test Only ] The adjusted loss\
+                                        \ for the year for the foreign property business.\
+                                        \ The value must be between 0 and 99999999999.99\
+                                        \ up to 2 decimal places."
+                                      example: 1000.45
+                                    foreignTaxPaid:
+                                      multipleOf: 0.01
+                                      maximum: 99999999999.99
+                                      minimum: 0
+                                      type: number
+                                      description: "[ Test Only ] The amount of foreign\
+                                        \ tax paid in pounds sterling for the foreign\
+                                        \ property business. The value must be between\
+                                        \ 0 and 99999999999.99 up to 2 decimal places."
+                                      example: 1000.45
                                     taxableProfit:
                                       multipleOf: 0.01
                                       maximum: 99999999999.99
@@ -24533,6 +24621,34 @@ paths:
                           additionalProperties: false
                           description: Object containing the deduction for foreign
                             property income sources.
+                        adjustedProfit:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted profit for the\
+                            \ year for the foreign property business. The value must\
+                            \ be between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        adjustedLoss:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted loss for the year\
+                            \ for the foreign property business. The value must be\
+                            \ between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        foreignTaxPaid:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The amount of foreign tax paid\
+                            \ in pounds sterling for the foreign property business.\
+                            \ The value must be between 0 and 99999999999.99 up to\
+                            \ 2 decimal places."
+                          example: 1000.45
                         taxableProfit:
                           maximum: 99999999999
                           minimum: 0
@@ -24862,6 +24978,36 @@ paths:
                                 additionalProperties: false
                                 description: Object containing the deduction for foreign
                                   property income sources.
+                              adjustedProfit:
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: "[ Test Only ] The adjusted profit for\
+                                  \ the year for the foreign property business. The\
+                                  \ value must be between 0 and 99999999999.99 up\
+                                  \ to 2 decimal places."
+                                example: 1000.45
+                              adjustedLoss:
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: "[ Test Only ] The adjusted loss for\
+                                  \ the year for the foreign property business. The\
+                                  \ value must be between 0 and 99999999999.99 up\
+                                  \ to 2 decimal places."
+                                example: 1000.45
+                              foreignTaxPaid:
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: "[ Test Only ] The amount of foreign\
+                                  \ tax paid in pounds sterling for the foreign property\
+                                  \ business. The value must be between 0 and 99999999999.99\
+                                  \ up to 2 decimal places."
+                                example: 1000.45
                               taxableProfit:
                                 multipleOf: 0.01
                                 maximum: 99999999999.99
@@ -25214,6 +25360,36 @@ paths:
                                       additionalProperties: false
                                       description: Object containing the deductions
                                         for foreign property income sources.
+                                    adjustedProfit:
+                                      multipleOf: 0.01
+                                      maximum: 99999999999.99
+                                      minimum: 0
+                                      type: number
+                                      description: "[ Test Only ] The adjusted profit\
+                                        \ for the year for the foreign property business.\
+                                        \ The value must be between 0 and 99999999999.99\
+                                        \ up to 2 decimal places."
+                                      example: 1000.45
+                                    adjustedLoss:
+                                      multipleOf: 0.01
+                                      maximum: 99999999999.99
+                                      minimum: 0
+                                      type: number
+                                      description: "[ Test Only ] The adjusted profit\
+                                        \ for the year for the foreign property business.\
+                                        \ The value must be between 0 and 99999999999.99\
+                                        \ up to 2 decimal places."
+                                      example: 1000.45
+                                    foreignTaxPaid:
+                                      multipleOf: 0.01
+                                      maximum: 99999999999.99
+                                      minimum: 0
+                                      type: number
+                                      description: "[ Test Only ] The amount of foreign\
+                                        \ tax paid in pounds sterling for the foreign\
+                                        \ property business. The value must be between\
+                                        \ 0 and 99999999999.99 up to 2 decimal places."
+                                      example: 1000.45
                                     taxableProfit:
                                       multipleOf: 0.01
                                       maximum: 99999999999.99
@@ -32507,7 +32683,7 @@ components:
       additionalProperties: false
       description: Retrieve a Self-Employment Business Source Adjustable Summary Response.
     response_4:
-      title: "[Test only]  For TY 2026-27 and after"
+      title: ' For TY 2026-27 and after'
       required:
       - adjustableSummaryCalculation
       - inputs
@@ -38816,7 +38992,7 @@ components:
             calculation.
       description: Retrieve a UK property Business Source Adjustable Summary Response.
     retrieve_uk_property_4:
-      title: "[Test only] For TY 2026-27 and after"
+      title: For TY 2026-27 and after
       required:
       - adjustableSummaryCalculation
       - adjustedSummaryCalculation
@@ -46002,6 +46178,33 @@ components:
               additionalProperties: false
               description: Object containing the deduction for foreign property income
                 sources.
+            adjustedProfit:
+              multipleOf: 0.01
+              maximum: 99999999999.99
+              minimum: 0
+              type: number
+              description: "[ Test Only ] The adjusted profit for the year for the\
+                \ foreign property business. The value must be between 0 and 99999999999.99\
+                \ up to 2 decimal places."
+              example: 1000.45
+            adjustedLoss:
+              multipleOf: 0.01
+              maximum: 99999999999.99
+              minimum: 0
+              type: number
+              description: "[ Test Only ] The adjusted loss for the year for the foreign\
+                \ property business. The value must be between 0 and 99999999999.99\
+                \ up to 2 decimal places."
+              example: 1000.45
+            foreignTaxPaid:
+              multipleOf: 0.01
+              maximum: 99999999999.99
+              minimum: 0
+              type: number
+              description: "[ Test Only ] The amount of foreign tax paid in pounds\
+                \ sterling for the foreign property business. The value must be between\
+                \ 0 and 99999999999.99 up to 2 decimal places."
+              example: 1000.45
             taxableProfit:
               multipleOf: 0.01
               maximum: 99999999999.99
@@ -46318,6 +46521,33 @@ components:
                     additionalProperties: false
                     description: Object containing the deduction for foreign property
                       income sources.
+                  adjustedProfit:
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: "[ Test Only ] The adjusted profit for the year for\
+                      \ the foreign property business. The value must be between 0\
+                      \ and 99999999999.99 up to 2 decimal places."
+                    example: 1000.45
+                  adjustedLoss:
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: "[ Test Only ] The adjusted loss for the year for\
+                      \ the foreign property business. The value must be between 0\
+                      \ and 99999999999.99 up to 2 decimal places."
+                    example: 1000.45
+                  foreignTaxPaid:
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: "[ Test Only ] The amount of foreign tax paid in\
+                      \ pounds sterling for the foreign property business. The value\
+                      \ must be between 0 and 99999999999.99 up to 2 decimal places."
+                    example: 1000.45
                   taxableProfit:
                     multipleOf: 0.01
                     maximum: 99999999999.99
@@ -46646,6 +46876,34 @@ components:
                           additionalProperties: false
                           description: Object containing the deductions for foreign
                             property income sources.
+                        adjustedProfit:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted profit for the\
+                            \ year for the foreign property business. The value must\
+                            \ be between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        adjustedLoss:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted loss for the year\
+                            \ for the foreign property business. The value must be\
+                            \ between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        foreignTaxPaid:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The amount of foreign tax paid\
+                            \ in pounds sterling for the foreign property business.\
+                            \ The value must be between 0 and 99999999999.99 up to\
+                            \ 2 decimal places."
+                          example: 1000.45
                         taxableProfit:
                           multipleOf: 0.01
                           maximum: 99999999999.99
@@ -47097,6 +47355,33 @@ components:
               additionalProperties: false
               description: Object containing the deduction for foreign property income
                 sources.
+            adjustedProfit:
+              multipleOf: 0.01
+              maximum: 99999999999.99
+              minimum: 0
+              type: number
+              description: "[ Test Only ] The adjusted profit for the year for the\
+                \ foreign property business. The value must be between 0 and 99999999999.99\
+                \ up to 2 decimal places."
+              example: 1000.45
+            adjustedLoss:
+              multipleOf: 0.01
+              maximum: 99999999999.99
+              minimum: 0
+              type: number
+              description: "[ Test Only ] The adjusted loss for the year for the foreign\
+                \ property business. The value must be between 0 and 99999999999.99\
+                \ up to 2 decimal places."
+              example: 1000.45
+            foreignTaxPaid:
+              multipleOf: 0.01
+              maximum: 99999999999.99
+              minimum: 0
+              type: number
+              description: "[ Test Only ] The amount of foreign tax paid in pounds\
+                \ sterling for the foreign property business. The value must be between\
+                \ 0 and 99999999999.99 up to 2 decimal places."
+              example: 1000.45
             taxableProfit:
               maximum: 99999999999
               minimum: 0
@@ -47411,6 +47696,33 @@ components:
                     additionalProperties: false
                     description: Object containing the deduction for foreign property
                       income sources.
+                  adjustedProfit:
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: "[ Test Only ] The adjusted profit for the year for\
+                      \ the foreign property business. The value must be between 0\
+                      \ and 99999999999.99 up to 2 decimal places."
+                    example: 1000.45
+                  adjustedLoss:
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: "[ Test Only ] The adjusted loss for the year for\
+                      \ the foreign property business. The value must be between 0\
+                      \ and 99999999999.99 up to 2 decimal places."
+                    example: 1000.45
+                  foreignTaxPaid:
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: "[ Test Only ] The amount of foreign tax paid in\
+                      \ pounds sterling for the foreign property business. The value\
+                      \ must be between 0 and 99999999999.99 up to 2 decimal places."
+                    example: 1000.45
                   taxableProfit:
                     multipleOf: 0.01
                     maximum: 99999999999.99
@@ -47739,6 +48051,34 @@ components:
                           additionalProperties: false
                           description: Object containing the deductions for foreign
                             property income sources.
+                        adjustedProfit:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted profit for the\
+                            \ year for the foreign property business. The value must\
+                            \ be between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        adjustedLoss:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The adjusted profit for the\
+                            \ year for the foreign property business. The value must\
+                            \ be between 0 and 99999999999.99 up to 2 decimal places."
+                          example: 1000.45
+                        foreignTaxPaid:
+                          multipleOf: 0.01
+                          maximum: 99999999999.99
+                          minimum: 0
+                          type: number
+                          description: "[ Test Only ] The amount of foreign tax paid\
+                            \ in pounds sterling for the foreign property business.\
+                            \ The value must be between 0 and 99999999999.99 up to\
+                            \ 2 decimal places."
+                          example: 1000.45
                         taxableProfit:
                           multipleOf: 0.01
                           maximum: 99999999999.99
